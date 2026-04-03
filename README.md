@@ -18,4 +18,8 @@
  and cant speak infront of more than 3 people without them 
  sweating and stuttering. What Im trying to say is that this 
  new journey and personal 65 week cirriculum I designed with AI
- aside from my work and school schedule, is going to demonstrate  what I know, why Im valuable and why I should become the Robotic Engineer that I have always wanted to be. I will be making a project to push to this github every week and cover topics such as progamming foundation, ML and Computer Vision, Advanced Roboics, Industrial Controls and IoT, Medical Device Domain, PLCs and more. I will upload the cirriculum to view.So Cheers! If you're reading this, god bless and feel free to reach out anytime.'  
+ aside from my work and school schedule, is going to demonstrate  what I know, why Im valuable and why I should become the Robotic Engineer that I have always wanted to be. 
+ 
+ I will be making a project to push to this github every week and cover topics such as progamming foundation, ML and Computer Vision, Advanced Roboics, Industrial Controls and IoT, Medical Device Domain, PLCs and more. I will upload the cirriculum to view.
+ 
+ So Cheers! If you're reading this, god bless and feel free to reach out anytime.'  
